@@ -1,0 +1,97 @@
+<!-- Хаб лекции. Метаданные: название, предмет, статус, наличие аудио. Две формы: Транскрибация, конспект. Ссылки на транскрипт и конспект при наличии-->
+{% extends "base.html" %}
+{% block title %}{{ lecture.title if lecture else "Лекция" }} — Fama{% endblock %}
+{% block content %}
+{% if lecture %}
+<h1>{{ lecture.title }}</h1>
+<p class="text-muted">Предмет: {{ lecture.subject }} | Статус: {{ lecture.status }} | Аудио: {{ "загружено" if lecture.audio_path else "не загружено" }}</p>
+
+{% if request.query_params.error %}
+<div class="alert alert-danger">Ошибка: {{ request.query_params.error }}</div>
+{% endif %}
+
+<div class="card mb-4">
+    <div class="card-body">
+        <h2 class="card-title">Транскрибация</h2>
+        <form action="/transcribe/{{ lecture.id }}" method="post">
+            <div class="mb-3">
+                <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="radio" name="mode" value="local" checked>
+                    <label class="form-check-label">Локально (Whisper medium)</label>
+                </div>
+                <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="radio" name="mode" value="api">
+                    <label class="form-check-label">API</label>
+                </div>
+            </div>
+            <div class="mb-3">
+                <label class="form-label">Base URL</label>
+                <input type="text" name="base_url" class="form-control" placeholder="https://...">
+            </div>
+            <div class="mb-3">
+                <label class="form-label">API-ключ</label>
+                <input type="password" name="api_key" class="form-control">
+            </div>
+            <div class="mb-3">
+                <label class="form-label">Модель (для API)</label>
+                <input type="text" name="model" class="form-control" placeholder="whisper-large-v3">
+            </div>
+            <button type="submit" class="btn btn-primary">Транскрибировать</button>
+        </form>
+    </div>
+</div>
+
+<div class="card mb-4">
+    <div class="card-body">
+        <h2 class="card-title">Конспект</h2>
+        <form action="/summarize/{{ lecture.id }}" method="post">
+            <div class="mb-3">
+                <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="radio" name="mode" value="local" checked>
+                    <label class="form-check-label">Локально (Ollama qwen2.5:7b-instruct)</label>
+                </div>
+                <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="radio" name="mode" value="api">
+                    <label class="form-check-label">API</label>
+                </div>
+            </div>
+            <div class="mb-3">
+                <label class="form-label">Base URL</label>
+                <input type="text" name="base_url" class="form-control" placeholder="https://...">
+            </div>
+            <div class="mb-3">
+                <label class="form-label">API-ключ</label>
+                <input type="password" name="api_key" class="form-control">
+            </div>
+            <div class="mb-3">
+                <label class="form-label">Модель (для API)</label>
+                <input type="text" name="model" class="form-control" placeholder="deepseek-flash">
+            </div>
+            <button type="submit" class="btn btn-primary">Сделать конспект</button>
+        </form>
+    </div>
+</div>
+
+{% if lecture.transcript %}
+<p><a href="/lecture/{{ lecture.id }}/transcript" class="btn btn-outline-primary">Открыть транскрипт</a></p>
+{% else %}
+<p class="text-muted">Транскрипт ещё не готов.</p>
+{% endif %}
+
+{% if lecture.summary %}
+<p><a href="/lecture/{{ lecture.id }}/summary" class="btn btn-outline-primary">Открыть конспект</a></p>
+{% else %}
+<p class="text-muted">Конспект ещё не готов.</p>
+{% endif %}
+
+<hr>
+
+<form action="/lecture/{{ lecture.id }}/delete" method="post"
+      onsubmit="return confirm('Удалить лекцию? Это действие необратимо.');">
+    <button type="submit" class="btn btn-danger">Удалить лекцию</button>
+</form>
+
+{% else %}
+<p>Лекция не найдена.</p>
+{% endif %}
+{% endblock %}

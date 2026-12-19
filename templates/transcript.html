@@ -1,0 +1,26 @@
+<!-- Страница транскрипта. Метаданные: язык, модель, Base URL, длительность. Текст самого транскрипта-->
+{% extends "base.html" %}
+{% block title %}Транскрипт — Fama{% endblock %}
+{% block content %}
+{% if lecture %}
+<h1>Транскрипт: {{ lecture.title }}</h1>
+{% if lecture.transcript %}
+<p>Язык: {{ lecture.transcript.language }}</p>
+<p>Модель: {{ lecture.transcript.model_used or "не указана" }}</p>
+<p>Base URL: {{ lecture.transcript.api_base_url or "локально" }}</p>
+<p>Длительность: {{ lecture.transcript.duration_sec // 3600 }} ч {{ (lecture.transcript.duration_sec % 3600) // 60 }} мин {{ lecture.transcript.duration_sec % 60 }} сек</p>
+{% if segments %}
+{% for seg in segments %}
+<p>{{ seg.text }}</p>
+{% endfor %}
+{% else %}
+<p>Транскрипт пуст.</p>
+{% endif %}
+{% else %}
+<p>Транскрипт ещё не готов.</p>
+{% endif %}
+<p><a href="/lecture/{{ lecture.id }}">Назад к лекции</a></p>
+{% else %}
+<p>Лекция не найдена.</p>
+{% endif %}
+{% endblock %}

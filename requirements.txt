@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+jinja2
+python-multipart
+requests
+pandas
+matplotlib
+numpy
+faster-whisper
+markdown
+
+# внешние программы — ставятся отдельно, не через pip:
+# ffmpeg и ffprobe (нарезка аудио, определение длительности)
+# Ollama с моделью qwen2.5:7b-instruct  (конспект на сервере)

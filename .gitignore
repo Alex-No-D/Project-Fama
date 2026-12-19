@@ -1,0 +1,31 @@
+# виртуальное окружение
+.venv/
+venv/
+env/
+
+# кеш Python
+__pycache__/
+*.py[cod]
+
+# среда разработки
+.idea/
+.vscode/
+
+# загруженные пользователем аудиозаписи
+data/audio/
+
+# тестовые записи
+*.mp3
+*.m4a
+*.wav
+*.ogg
+*.webm
+
+# системный мусор
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# логи и временные файлы
+*.log
+tmp/

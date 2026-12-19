@@ -1,0 +1,21 @@
+<!-- Страница конспекта. Метаданные:модель, Base URL. Отрендеренный конспект -->
+{% extends "base.html" %}
+{% block title %}Конспект — Fama{% endblock %}
+{% block content %}
+{% if lecture %}
+<h1>Конспект: {{ lecture.title }}</h1>
+{% if lecture.summary %}
+<p>Модель: {{ lecture.summary.model_used }}</p>
+<p>Base URL: {{ lecture.summary.api_base_url or "локально" }}</p>
+
+<button onclick="window.print()" class="btn btn-primary mb-3">Скачать PDF</button>
+
+<div class="summary-content">{{ summary_html | safe }}</div>
+{% else %}
+<p>Конспект ещё не готов.</p>
+{% endif %}
+<p><a href="/lecture/{{ lecture.id }}" class="btn btn-outline-secondary">← Назад к лекции</a></p>
+{% else %}
+<p>Лекция не найдена.</p>
+{% endif %}
+{% endblock %}

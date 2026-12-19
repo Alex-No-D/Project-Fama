@@ -1,0 +1,716 @@
+user_id,date,time,page,action,duration_sec,is_new_user,subject
+u_power_017,2026-09-01,01:05,/lecture/1,download,9,True,Алгоритмы
+u_regular_050,2026-09-01,09:15,/lecture/4,view_transcript,316,True,Базы данных
+u_onetime_146,2026-09-01,10:19,/search,search,47,True,Матанализ
+u_regular_047,2026-09-01,22:59,/search,upload_lecture,51,True,Линейная алгебра
+u_power_008,2026-09-02,06:49,/lecture/2,download,4,False,Теория вероятностей
+u_power_020,2026-09-02,07:22,/lecture/2,view_transcript,508,False,Python
+u_regular_058,2026-09-02,09:12,/search,download,3,False,Физика
+u_regular_067,2026-09-02,10:24,/stats,view_summary,1042,False,Физика
+u_regular_048,2026-09-02,10:38,/lecture/3,view_home,15,False,Линейная алгебра
+u_regular_009,2026-09-02,11:50,/,view_lecture,631,False,Матанализ
+u_onetime_107,2026-09-02,14:12,/lecture/5,view_home,28,True,Линейная алгебра
+u_power_001,2026-09-02,14:12,/stats,search,45,False,Веб-разработка
+u_onetime_117,2026-09-02,15:30,/lecture/1,view_transcript,354,True,Python
+u_power_006,2026-09-02,17:44,/lecture/4,view_home,20,False,Компьютерные сети
+u_power_019,2026-09-02,18:12,/search,view_summary,1099,False,Физика
+u_power_017,2026-09-02,19:42,/lecture/4,view_summary,636,False,Линейная алгебра
+u_onetime_109,2026-09-03,07:14,/lecture/3,view_transcript,304,True,Веб-разработка
+u_regular_043,2026-09-03,11:43,/lecture/3,view_home,18,False,Машинное обучение
+u_regular_053,2026-09-03,12:52,/upload,view_home,11,True,Python
+u_onetime_095,2026-09-03,16:15,/upload,view_home,26,True,Операционные системы
+u_regular_065,2026-09-03,22:37,/lecture/5,view_home,27,True,Алгоритмы
+u_power_008,2026-09-03,23:12,/lecture/1,download,9,False,Алгоритмы
+u_onetime_002,2026-09-04,07:14,/stats,view_transcript,193,True,Физика
+u_regular_067,2026-09-04,07:35,/lecture/4,view_home,24,False,Теория вероятностей
+u_power_013,2026-09-04,08:56,/lecture/2,search,13,False,Python
+u_onetime_059,2026-09-04,08:59,/lecture/2,view_lecture,721,True,Базы данных
+u_power_019,2026-09-04,11:03,/lecture/3,view_summary,504,False,Матанализ
+u_power_014,2026-09-04,11:10,/lecture/2,search,59,False,Физика
+u_regular_073,2026-09-04,14:18,/upload,view_transcript,223,True,Машинное обучение
+u_regular_074,2026-09-04,18:56,/lecture/5,upload_lecture,47,False,Теория вероятностей
+u_power_005,2026-09-04,19:42,/stats,search,23,False,Операционные системы
+u_onetime_140,2026-09-04,22:38,/lecture/1,view_summary,1026,True,Базы данных
+u_regular_032,2026-09-05,07:15,/lecture/4,view_summary,675,True,Теория вероятностей
+u_regular_053,2026-09-05,10:11,/lecture/5,view_summary,1084,False,Дискретная математика
+u_power_002,2026-09-05,13:22,/search,search,15,False,Алгоритмы
+u_regular_044,2026-09-05,15:44,/search,view_home,5,True,Дискретная математика
+u_regular_048,2026-09-05,23:25,/lecture/3,view_summary,490,True,Python
+u_onetime_053,2026-09-06,00:49,/lecture/1,view_home,13,True,Машинное обучение
+u_power_023,2026-09-06,09:31,/lecture/4,view_lecture,570,False,Физика
+u_onetime_149,2026-09-06,10:30,/lecture/5,view_summary,1130,True,Теория вероятностей
+u_power_021,2026-09-06,10:41,/upload,upload_lecture,42,False,Алгоритмы
+u_regular_029,2026-09-06,11:21,/search,search,21,False,Машинное обучение
+u_regular_055,2026-09-06,12:14,/,view_transcript,566,False,Матанализ
+u_regular_015,2026-09-06,12:29,/lecture/5,download,7,False,Операционные системы
+u_regular_040,2026-09-06,12:36,/stats,view_summary,671,False,Базы данных
+u_power_023,2026-09-06,17:33,/lecture/5,download,7,False,Линейная алгебра
+u_onetime_132,2026-09-06,18:11,/search,view_transcript,513,True,Базы данных
+u_regular_064,2026-09-06,21:43,/,download,10,False,Матанализ
+u_power_007,2026-09-06,21:57,/lecture/4,search,36,False,Линейная алгебра
+u_power_021,2026-09-07,08:16,/lecture/2,view_summary,888,False,Базы данных
+u_regular_058,2026-09-07,09:43,/upload,view_summary,340,True,Физика
+u_power_011,2026-09-07,11:46,/lecture/5,view_transcript,265,True,Линейная алгебра
+u_power_019,2026-09-07,15:27,/stats,search,40,False,Матанализ
+u_regular_043,2026-09-07,16:10,/lecture/5,view_transcript,549,False,Матанализ
+u_regular_030,2026-09-07,20:21,/lecture/5,view_lecture,676,False,Теория вероятностей
+u_power_014,2026-09-07,20:45,/search,upload_lecture,33,True,Компьютерные сети
+u_regular_012,2026-09-07,22:38,/stats,view_lecture,406,False,Физика
+u_power_015,2026-09-08,00:17,/lecture/1,view_lecture,472,False,Линейная алгебра
+u_onetime_128,2026-09-08,08:19,/lecture/3,view_summary,1144,True,Линейная алгебра
+u_power_012,2026-09-08,08:44,/lecture/4,view_summary,387,False,Компьютерные сети
+u_onetime_024,2026-09-08,09:36,/search,download,3,True,Алгоритмы
+u_regular_008,2026-09-08,12:12,/upload,download,9,True,Веб-разработка
+u_regular_061,2026-09-08,15:53,/,search,52,False,Python
+u_regular_044,2026-09-08,17:33,/search,view_lecture,632,False,Компьютерные сети
+u_power_013,2026-09-09,06:35,/lecture/3,view_lecture,633,False,Компьютерные сети
+u_regular_055,2026-09-09,07:02,/,view_transcript,524,False,Физика
+u_regular_068,2026-09-09,08:17,/upload,view_transcript,427,False,Дискретная математика
+u_regular_014,2026-09-09,08:40,/stats,download,3,True,Физика
+u_regular_001,2026-09-09,09:43,/upload,download,5,False,Теория вероятностей
+u_regular_034,2026-09-09,10:45,/lecture/5,view_summary,838,True,Теория вероятностей
+u_power_014,2026-09-09,11:17,/lecture/3,view_summary,1182,False,Базы данных
+u_onetime_094,2026-09-09,18:41,/lecture/2,view_home,5,True,Физика
+u_onetime_068,2026-09-09,21:58,/upload,view_lecture,621,True,Машинное обучение
+u_regular_005,2026-09-10,08:14,/lecture/5,search,56,False,Компьютерные сети
+u_power_009,2026-09-10,11:42,/lecture/4,view_lecture,403,False,Базы данных
+u_regular_071,2026-09-10,13:38,/stats,view_transcript,385,False,Компьютерные сети
+u_regular_032,2026-09-10,15:33,/lecture/3,view_lecture,621,False,Физика
+u_onetime_119,2026-09-10,15:43,/lecture/3,view_home,9,True,Алгоритмы
+u_regular_052,2026-09-10,20:07,/stats,view_home,22,True,Физика
+u_regular_036,2026-09-11,05:41,/lecture/2,view_summary,571,False,Операционные системы
+u_onetime_073,2026-09-11,10:42,/upload,view_summary,643,True,Физика
+u_regular_014,2026-09-11,10:42,/search,view_transcript,490,False,Теория вероятностей
+u_regular_046,2026-09-11,11:28,/search,view_summary,1065,False,Физика
+u_power_013,2026-09-11,12:54,/stats,view_summary,814,False,Операционные системы
+u_power_001,2026-09-11,15:50,/,view_summary,599,False,Базы данных
+u_regular_021,2026-09-11,16:09,/lecture/5,download,6,False,Матанализ
+u_power_007,2026-09-11,16:32,/upload,view_home,17,False,Операционные системы
+u_power_015,2026-09-12,07:27,/lecture/5,view_summary,713,False,Линейная алгебра
+u_regular_067,2026-09-12,08:28,/lecture/5,view_summary,824,True,Алгоритмы
+u_onetime_005,2026-09-12,11:22,/lecture/3,search,48,True,Python
+u_power_011,2026-09-12,11:39,/,search,55,False,Теория вероятностей
+u_power_020,2026-09-12,11:56,/lecture/4,view_lecture,639,False,Дискретная математика
+u_regular_049,2026-09-12,12:06,/search,upload_lecture,18,False,Дискретная математика
+u_power_003,2026-09-12,12:47,/search,view_lecture,677,False,Линейная алгебра
+u_power_004,2026-09-12,17:00,/lecture/1,view_lecture,379,False,Операционные системы
+u_regular_006,2026-09-12,18:00,/search,view_lecture,426,True,Дискретная математика
+u_power_018,2026-09-12,18:39,/stats,view_summary,820,False,Физика
+u_power_010,2026-09-12,19:42,/search,view_summary,643,False,Python
+u_regular_039,2026-09-12,21:32,/lecture/2,view_transcript,303,False,Операционные системы
+u_onetime_037,2026-09-12,21:54,/search,view_lecture,716,True,Линейная алгебра
+u_power_012,2026-09-13,03:10,/search,view_summary,383,False,Алгоритмы
+u_power_024,2026-09-13,08:57,/stats,view_summary,339,False,Компьютерные сети
+u_regular_041,2026-09-13,12:50,/lecture/4,download,10,False,Матанализ
+u_power_014,2026-09-13,13:47,/lecture/1,view_lecture,872,False,Веб-разработка
+u_power_004,2026-09-13,16:53,/lecture/1,view_transcript,243,False,Линейная алгебра
+u_regular_011,2026-09-13,18:07,/stats,search,51,True,Машинное обучение
+u_regular_011,2026-09-13,18:23,/,search,45,False,Операционные системы
+u_regular_001,2026-09-13,18:45,/lecture/1,search,38,False,Машинное обучение
+u_regular_059,2026-09-13,19:46,/lecture/2,view_transcript,343,False,Дискретная математика
+u_regular_072,2026-09-14,01:16,/stats,view_lecture,831,False,Операционные системы
+u_power_011,2026-09-14,06:10,/upload,search,20,False,Компьютерные сети
+u_regular_031,2026-09-14,06:42,/lecture/5,view_lecture,756,True,Матанализ
+u_regular_066,2026-09-14,07:19,/lecture/3,view_transcript,569,False,Алгоритмы
+u_power_004,2026-09-14,07:23,/lecture/5,search,18,False,Матанализ
+u_power_007,2026-09-14,08:29,/stats,view_lecture,423,False,Дискретная математика
+u_power_017,2026-09-14,12:37,/search,view_transcript,471,False,Матанализ
+u_regular_040,2026-09-14,12:56,/lecture/5,view_lecture,674,True,Дискретная математика
+u_onetime_001,2026-09-14,17:57,/lecture/5,view_transcript,482,True,Python
+u_power_000,2026-09-14,19:34,/lecture/2,upload_lecture,30,False,Линейная алгебра
+u_regular_062,2026-09-14,20:33,/stats,view_home,11,False,Базы данных
+u_regular_032,2026-09-15,03:11,/stats,view_transcript,378,False,Алгоритмы
+u_regular_007,2026-09-15,08:02,/upload,view_lecture,804,True,Алгоритмы
+u_power_022,2026-09-15,08:51,/stats,view_summary,355,False,Линейная алгебра
+u_power_000,2026-09-15,09:55,/lecture/4,view_transcript,507,False,Операционные системы
+u_power_013,2026-09-15,12:09,/upload,view_summary,896,False,Алгоритмы
+u_power_006,2026-09-15,13:38,/lecture/1,view_home,26,False,Алгоритмы
+u_power_024,2026-09-15,14:30,/lecture/1,view_transcript,482,False,Веб-разработка
+u_onetime_127,2026-09-15,15:41,/lecture/1,view_home,13,True,Алгоритмы
+u_onetime_019,2026-09-15,17:34,/lecture/4,view_summary,1087,True,Алгоритмы
+u_power_019,2026-09-15,18:35,/lecture/5,view_transcript,472,False,Веб-разработка
+u_regular_012,2026-09-15,18:36,/stats,view_lecture,739,False,Операционные системы
+u_regular_027,2026-09-15,19:31,/stats,view_summary,316,False,Операционные системы
+u_onetime_064,2026-09-15,20:16,/,upload_lecture,26,True,Алгоритмы
+u_regular_015,2026-09-16,00:47,/lecture/5,view_transcript,246,False,Компьютерные сети
+u_power_024,2026-09-16,07:42,/stats,view_home,24,False,Python
+u_onetime_028,2026-09-16,09:04,/lecture/2,view_lecture,867,True,Операционные системы
+u_onetime_129,2026-09-16,13:19,/stats,view_summary,578,True,Компьютерные сети
+u_onetime_078,2026-09-16,13:51,/stats,view_transcript,451,True,Операционные системы
+u_onetime_043,2026-09-16,21:36,/upload,view_lecture,340,True,Теория вероятностей
+u_onetime_056,2026-09-17,05:23,/,search,60,True,Дискретная математика
+u_regular_004,2026-09-17,07:18,/lecture/1,view_lecture,725,False,Физика
+u_onetime_070,2026-09-17,08:42,/lecture/3,download,4,True,Теория вероятностей
+u_regular_009,2026-09-17,15:51,/,upload_lecture,52,True,Матанализ
+u_regular_008,2026-09-17,18:13,/stats,view_home,29,False,Физика
+u_regular_054,2026-09-17,18:14,/,search,58,False,Базы данных
+u_regular_037,2026-09-17,18:32,/lecture/2,view_summary,626,False,Линейная алгебра
+u_onetime_031,2026-09-17,18:56,/lecture/2,view_summary,784,True,Линейная алгебра
+u_regular_035,2026-09-17,20:49,/lecture/1,view_summary,901,True,Матанализ
+u_power_019,2026-09-18,08:38,/stats,view_summary,1066,False,Базы данных
+u_regular_069,2026-09-18,10:25,/lecture/4,view_lecture,689,True,Линейная алгебра
+u_regular_051,2026-09-18,14:29,/lecture/4,view_summary,920,False,Теория вероятностей
+u_regular_026,2026-09-18,18:30,/upload,view_transcript,182,False,Python
+u_power_023,2026-09-18,20:12,/upload,view_lecture,378,False,Python
+u_power_007,2026-09-19,07:15,/stats,download,8,False,Python
+u_regular_002,2026-09-19,09:40,/,view_lecture,561,False,Линейная алгебра
+u_regular_028,2026-09-19,10:00,/lecture/5,view_summary,546,True,Матанализ
+u_power_010,2026-09-19,10:04,/lecture/1,view_lecture,627,False,Веб-разработка
+u_regular_073,2026-09-19,11:21,/stats,view_transcript,285,False,Линейная алгебра
+u_onetime_144,2026-09-19,11:58,/lecture/1,view_summary,1064,True,Алгоритмы
+u_power_009,2026-09-19,16:58,/stats,view_home,8,False,Дискретная математика
+u_power_012,2026-09-20,05:00,/search,view_transcript,330,False,Физика
+u_onetime_102,2026-09-20,12:46,/lecture/3,view_transcript,513,True,Операционные системы
+u_onetime_055,2026-09-20,15:53,/lecture/1,view_lecture,865,True,Теория вероятностей
+u_onetime_017,2026-09-20,16:50,/upload,view_summary,910,True,Теория вероятностей
+u_onetime_084,2026-09-20,17:04,/stats,view_transcript,349,True,Линейная алгебра
+u_regular_012,2026-09-20,17:14,/stats,search,32,False,Дискретная математика
+u_regular_011,2026-09-20,17:30,/upload,view_home,7,False,Теория вероятностей
+u_onetime_124,2026-09-21,00:28,/lecture/3,view_summary,781,True,Python
+u_power_013,2026-09-21,06:45,/stats,view_transcript,249,False,Операционные системы
+u_power_006,2026-09-21,09:06,/upload,search,53,False,Физика
+u_regular_025,2026-09-21,10:57,/upload,view_transcript,403,False,Физика
+u_onetime_060,2026-09-21,18:06,/search,view_lecture,339,True,Физика
+u_power_014,2026-09-21,19:16,/upload,view_summary,1005,False,Базы данных
+u_power_023,2026-09-22,00:15,/lecture/5,view_summary,1029,True,Базы данных
+u_regular_063,2026-09-22,06:54,/lecture/4,view_transcript,581,False,Операционные системы
+u_power_018,2026-09-22,14:52,/lecture/5,view_summary,1038,False,Алгоритмы
+u_onetime_089,2026-09-22,19:58,/stats,view_home,24,True,Python
+u_power_021,2026-09-22,22:49,/upload,view_transcript,183,False,Физика
+u_power_013,2026-09-22,22:51,/lecture/5,upload_lecture,12,False,Алгоритмы
+u_regular_002,2026-09-23,06:55,/search,view_lecture,546,False,Операционные системы
+u_power_023,2026-09-23,11:24,/stats,view_lecture,379,False,Базы данных
+u_onetime_021,2026-09-23,14:06,/stats,search,29,True,Операционные системы
+u_power_000,2026-09-23,19:45,/upload,search,49,False,Веб-разработка
+u_regular_049,2026-09-24,01:21,/lecture/2,view_summary,881,False,Матанализ
+u_power_008,2026-09-24,10:28,/lecture/2,search,12,False,Веб-разработка
+u_power_024,2026-09-24,14:25,/,view_summary,877,False,Машинное обучение
+u_power_015,2026-09-24,18:31,/lecture/4,view_lecture,481,False,Веб-разработка
+u_regular_024,2026-09-24,19:49,/search,view_summary,469,True,Python
+u_onetime_133,2026-09-24,23:27,/upload,view_summary,803,True,Линейная алгебра
+u_power_019,2026-09-25,10:11,/lecture/1,download,3,False,Матанализ
+u_onetime_112,2026-09-25,10:47,/lecture/1,view_transcript,570,True,Физика
+u_power_018,2026-09-25,18:06,/upload,view_summary,347,False,Линейная алгебра
+u_regular_049,2026-09-25,19:21,/lecture/3,upload_lecture,39,True,Машинное обучение
+u_regular_016,2026-09-25,20:22,/lecture/2,view_lecture,451,False,Алгоритмы
+u_onetime_098,2026-09-26,06:44,/upload,search,25,True,Машинное обучение
+u_regular_033,2026-09-26,07:54,/search,view_home,10,True,Алгоритмы
+u_onetime_022,2026-09-26,08:48,/stats,upload_lecture,59,True,Python
+u_regular_025,2026-09-26,19:08,/search,search,13,False,Дискретная математика
+u_regular_046,2026-09-26,19:17,/lecture/1,download,6,False,Алгоритмы
+u_onetime_061,2026-09-26,19:29,/lecture/2,view_lecture,533,True,Python
+u_regular_057,2026-09-27,10:05,/upload,download,7,False,Компьютерные сети
+u_power_007,2026-09-27,13:29,/upload,view_lecture,422,False,Матанализ
+u_power_019,2026-09-27,16:18,/lecture/1,view_summary,988,False,Машинное обучение
+u_onetime_057,2026-09-27,17:42,/stats,view_home,29,True,Теория вероятностей
+u_onetime_123,2026-09-28,09:05,/stats,upload_lecture,21,True,Алгоритмы
+u_power_000,2026-09-28,09:48,/upload,view_summary,1115,True,Операционные системы
+u_regular_022,2026-09-28,11:49,/lecture/1,view_transcript,295,False,Матанализ
+u_regular_011,2026-09-28,12:56,/search,view_lecture,647,False,Теория вероятностей
+u_onetime_096,2026-09-28,13:16,/upload,view_summary,471,True,Матанализ
+u_regular_008,2026-09-28,16:38,/lecture/4,download,2,False,Физика
+u_onetime_113,2026-09-28,18:17,/stats,view_summary,1078,True,Операционные системы
+u_onetime_038,2026-09-28,19:57,/,view_home,17,True,Теория вероятностей
+u_onetime_029,2026-09-29,00:45,/upload,view_summary,534,True,Python
+u_power_009,2026-09-29,02:30,/lecture/2,view_home,24,False,Матанализ
+u_onetime_077,2026-09-29,08:44,/stats,view_transcript,205,True,Физика
+u_power_007,2026-09-29,10:26,/lecture/3,download,7,True,Алгоритмы
+u_regular_057,2026-09-29,10:45,/,view_home,19,True,Компьютерные сети
+u_power_004,2026-09-29,14:28,/lecture/4,view_home,27,False,Алгоритмы
+u_power_001,2026-09-29,15:10,/search,view_summary,879,False,Компьютерные сети
+u_regular_006,2026-09-29,17:40,/lecture/3,search,54,False,Веб-разработка
+u_power_014,2026-09-29,17:40,/lecture/4,view_summary,987,False,Компьютерные сети
+u_power_015,2026-09-29,18:08,/stats,view_lecture,322,False,Матанализ
+u_power_024,2026-09-29,19:38,/lecture/1,view_home,23,False,Операционные системы
+u_regular_046,2026-09-30,05:26,/upload,view_lecture,783,False,Веб-разработка
+u_power_023,2026-09-30,06:41,/lecture/1,view_lecture,453,False,Матанализ
+u_onetime_125,2026-09-30,10:18,/upload,view_summary,764,True,Веб-разработка
+u_regular_015,2026-09-30,14:53,/upload,view_summary,662,False,Теория вероятностей
+u_regular_074,2026-09-30,19:40,/lecture/5,upload_lecture,50,False,Теория вероятностей
+u_power_024,2026-09-30,21:30,/lecture/4,view_summary,690,False,Операционные системы
+u_onetime_126,2026-09-30,21:50,/lecture/2,view_summary,903,True,Теория вероятностей
+u_power_002,2026-10-01,09:47,/lecture/5,view_summary,659,False,Матанализ
+u_onetime_082,2026-10-01,10:04,/lecture/3,view_summary,540,True,Дискретная математика
+u_regular_056,2026-10-01,10:09,/lecture/2,download,10,True,Теория вероятностей
+u_regular_026,2026-10-01,11:05,/lecture/4,view_lecture,328,True,Алгоритмы
+u_regular_003,2026-10-01,11:22,/lecture/3,view_summary,1016,False,Python
+u_power_007,2026-10-01,12:03,/lecture/3,download,4,False,Алгоритмы
+u_power_023,2026-10-01,19:51,/stats,download,4,False,Матанализ
+u_regular_007,2026-10-01,20:08,/stats,view_lecture,679,False,Теория вероятностей
+u_power_014,2026-10-01,20:51,/lecture/5,search,48,False,Веб-разработка
+u_onetime_120,2026-10-02,07:48,/lecture/2,view_transcript,485,True,Компьютерные сети
+u_onetime_011,2026-10-02,08:24,/lecture/2,view_lecture,870,True,Веб-разработка
+u_regular_074,2026-10-02,14:35,/lecture/5,upload_lecture,45,True,Линейная алгебра
+u_onetime_015,2026-10-02,18:34,/lecture/5,view_lecture,898,True,Операционные системы
+u_onetime_104,2026-10-02,19:05,/lecture/2,view_lecture,761,True,Линейная алгебра
+u_onetime_081,2026-10-02,19:17,/search,view_summary,833,True,Веб-разработка
+u_power_020,2026-10-03,00:29,/,view_summary,458,False,Матанализ
+u_onetime_131,2026-10-03,03:14,/lecture/3,download,2,True,Операционные системы
+u_regular_017,2026-10-03,08:38,/upload,upload_lecture,58,True,Матанализ
+u_regular_026,2026-10-03,09:09,/stats,view_transcript,552,False,Теория вероятностей
+u_power_018,2026-10-03,16:12,/lecture/2,view_home,17,False,Линейная алгебра
+u_power_014,2026-10-03,16:19,/lecture/3,view_summary,1026,False,Теория вероятностей
+u_onetime_052,2026-10-03,20:54,/lecture/5,view_home,25,True,Базы данных
+u_onetime_118,2026-10-03,21:30,/lecture/5,view_home,7,True,Линейная алгебра
+u_regular_068,2026-10-03,21:46,/lecture/2,view_summary,908,False,Линейная алгебра
+u_regular_009,2026-10-04,05:47,/upload,view_transcript,238,False,Линейная алгебра
+u_onetime_050,2026-10-04,07:06,/lecture/3,view_summary,459,True,Базы данных
+u_power_010,2026-10-04,09:44,/upload,view_home,13,False,Машинное обучение
+u_power_013,2026-10-04,11:31,/,view_summary,784,False,Матанализ
+u_regular_032,2026-10-04,18:45,/lecture/3,view_transcript,493,False,Машинное обучение
+u_power_008,2026-10-04,19:11,/search,view_home,17,True,Компьютерные сети
+u_onetime_039,2026-10-04,21:50,/stats,view_transcript,396,True,Веб-разработка
+u_onetime_013,2026-10-05,06:58,/lecture/2,download,7,True,Веб-разработка
+u_power_008,2026-10-05,08:20,/lecture/3,view_summary,330,False,Python
+u_regular_014,2026-10-05,09:32,/upload,view_home,18,False,Базы данных
+u_onetime_143,2026-10-05,12:30,/search,download,5,True,Компьютерные сети
+u_regular_038,2026-10-05,13:09,/lecture/5,view_home,14,True,Операционные системы
+u_power_006,2026-10-05,15:16,/upload,view_summary,890,False,Линейная алгебра
+u_power_006,2026-10-05,18:07,/lecture/4,view_summary,330,False,Теория вероятностей
+u_power_013,2026-10-05,18:38,/search,view_summary,492,False,Физика
+u_power_002,2026-10-05,21:32,/lecture/1,download,3,False,Теория вероятностей
+u_power_004,2026-10-06,07:23,/lecture/1,view_lecture,680,False,Python
+u_power_013,2026-10-06,12:39,/lecture/5,view_summary,1010,False,Python
+u_onetime_009,2026-10-06,13:53,/lecture/4,view_lecture,679,True,Физика
+u_regular_062,2026-10-06,15:18,/lecture/5,view_home,27,False,Матанализ
+u_power_002,2026-10-06,16:10,/lecture/3,view_lecture,599,False,Операционные системы
+u_power_005,2026-10-06,17:15,/lecture/3,view_summary,914,False,Машинное обучение
+u_onetime_145,2026-10-06,18:54,/stats,view_transcript,583,True,Базы данных
+u_power_003,2026-10-06,20:08,/lecture/2,view_summary,435,True,Матанализ
+u_regular_027,2026-10-07,09:07,/search,view_home,18,True,Алгоритмы
+u_power_012,2026-10-07,10:06,/stats,view_home,23,False,Линейная алгебра
+u_power_024,2026-10-07,16:34,/,view_transcript,276,False,Машинное обучение
+u_power_019,2026-10-07,17:09,/lecture/3,search,54,False,Физика
+u_regular_002,2026-10-07,17:10,/lecture/3,view_home,16,False,Веб-разработка
+u_regular_045,2026-10-07,17:44,/search,view_summary,624,False,Дискретная математика
+u_regular_035,2026-10-07,19:16,/lecture/3,upload_lecture,45,False,Матанализ
+u_onetime_114,2026-10-07,22:53,/lecture/4,upload_lecture,24,True,Матанализ
+u_power_017,2026-10-08,09:03,/,view_home,10,False,Базы данных
+u_power_020,2026-10-08,09:48,/stats,view_summary,786,False,Веб-разработка
+u_regular_029,2026-10-08,09:50,/lecture/4,upload_lecture,12,False,Базы данных
+u_onetime_020,2026-10-08,12:29,/lecture/3,view_home,28,True,Компьютерные сети
+u_power_008,2026-10-08,14:56,/upload,view_summary,362,False,Базы данных
+u_onetime_116,2026-10-08,17:08,/search,view_summary,1070,True,Алгоритмы
+u_regular_070,2026-10-08,18:40,/lecture/2,view_transcript,474,False,Дискретная математика
+u_regular_023,2026-10-08,19:06,/stats,view_transcript,456,True,Python
+u_power_021,2026-10-08,21:09,/,view_lecture,682,False,Компьютерные сети
+u_onetime_115,2026-10-09,01:34,/,view_home,6,True,Компьютерные сети
+u_regular_073,2026-10-09,05:45,/upload,view_home,15,False,Веб-разработка
+u_regular_065,2026-10-09,08:15,/lecture/5,view_summary,1169,False,Веб-разработка
+u_regular_035,2026-10-09,08:20,/lecture/4,download,5,False,Компьютерные сети
+u_regular_056,2026-10-09,10:35,/lecture/5,download,4,False,Компьютерные сети
+u_onetime_069,2026-10-09,14:42,/lecture/3,view_transcript,386,True,Компьютерные сети
+u_power_007,2026-10-09,18:15,/search,view_transcript,482,False,Физика
+u_onetime_099,2026-10-09,19:38,/,search,60,True,Дискретная математика
+u_power_014,2026-10-09,19:53,/lecture/1,view_summary,871,False,Базы данных
+u_regular_001,2026-10-09,20:02,/lecture/3,view_lecture,357,False,Дискретная математика
+u_regular_015,2026-10-09,21:49,/lecture/3,view_home,13,False,Дискретная математика
+u_onetime_097,2026-10-10,07:01,/lecture/5,download,8,True,Машинное обучение
+u_power_015,2026-10-10,08:52,/search,view_home,14,False,Машинное обучение
+u_power_022,2026-10-10,09:47,/lecture/2,download,7,True,Теория вероятностей
+u_onetime_027,2026-10-10,12:42,/stats,view_summary,748,True,Линейная алгебра
+u_power_012,2026-10-10,18:30,/lecture/3,view_transcript,518,False,Алгоритмы
+u_power_017,2026-10-11,01:55,/lecture/2,view_summary,1085,False,Веб-разработка
+u_onetime_041,2026-10-11,06:37,/lecture/1,view_transcript,451,True,Python
+u_power_001,2026-10-11,07:19,/lecture/1,view_home,16,True,Компьютерные сети
+u_power_009,2026-10-11,08:35,/lecture/4,view_summary,928,False,Физика
+u_onetime_045,2026-10-11,09:25,/lecture/3,view_home,25,True,Линейная алгебра
+u_power_014,2026-10-11,17:46,/lecture/3,view_home,20,False,Базы данных
+u_onetime_083,2026-10-11,20:05,/lecture/5,view_home,12,True,Машинное обучение
+u_power_007,2026-10-11,21:25,/lecture/4,view_summary,1053,False,Дискретная математика
+u_regular_045,2026-10-11,21:29,/stats,download,7,True,Дискретная математика
+u_onetime_079,2026-10-11,21:57,/stats,view_transcript,597,True,Теория вероятностей
+u_onetime_046,2026-10-11,21:59,/upload,view_home,19,True,Алгоритмы
+u_regular_066,2026-10-12,03:17,/search,view_summary,761,True,Физика
+u_power_007,2026-10-12,06:29,/lecture/3,view_home,11,False,Операционные системы
+u_power_009,2026-10-12,08:10,/search,view_summary,747,False,Веб-разработка
+u_regular_010,2026-10-12,11:38,/stats,view_transcript,412,False,Операционные системы
+u_regular_010,2026-10-12,16:04,/stats,view_home,24,False,Машинное обучение
+u_regular_020,2026-10-12,16:32,/search,upload_lecture,13,True,Алгоритмы
+u_power_020,2026-10-12,16:49,/search,download,6,False,Операционные системы
+u_power_003,2026-10-12,16:55,/upload,view_summary,1050,False,Машинное обучение
+u_power_003,2026-10-12,19:48,/search,search,35,False,Матанализ
+u_onetime_012,2026-10-12,19:49,/lecture/4,view_home,6,True,Теория вероятностей
+u_onetime_148,2026-10-12,20:44,/lecture/2,view_lecture,692,True,Теория вероятностей
+u_regular_042,2026-10-12,21:20,/lecture/3,upload_lecture,49,False,Операционные системы
+u_onetime_030,2026-10-13,06:15,/lecture/2,view_lecture,797,True,Компьютерные сети
+u_power_008,2026-10-13,07:29,/lecture/5,view_home,23,False,Машинное обучение
+u_regular_021,2026-10-13,07:43,/lecture/1,view_lecture,558,False,Дискретная математика
+u_regular_060,2026-10-13,09:36,/stats,search,41,False,Веб-разработка
+u_regular_069,2026-10-13,12:52,/lecture/1,search,48,False,Базы данных
+u_power_018,2026-10-13,15:39,/lecture/4,view_summary,1033,False,Машинное обучение
+u_regular_016,2026-10-13,18:04,/stats,view_transcript,238,False,Компьютерные сети
+u_regular_042,2026-10-13,19:33,/stats,view_transcript,490,False,Матанализ
+u_power_015,2026-10-14,12:36,/lecture/1,search,39,False,Дискретная математика
+u_onetime_092,2026-10-14,18:24,/lecture/3,view_lecture,731,True,Алгоритмы
+u_power_009,2026-10-14,18:58,/,search,30,False,Python
+u_regular_020,2026-10-14,22:05,/,view_transcript,268,False,Физика
+u_regular_065,2026-10-15,05:27,/lecture/4,view_lecture,377,False,Операционные системы
+u_regular_055,2026-10-15,08:12,/,download,3,True,Веб-разработка
+u_onetime_134,2026-10-15,12:20,/lecture/1,view_summary,1178,True,Дискретная математика
+u_regular_073,2026-10-15,13:28,/lecture/4,view_summary,763,False,Алгоритмы
+u_power_018,2026-10-15,17:41,/,view_lecture,871,False,Python
+u_regular_039,2026-10-16,05:18,/search,view_transcript,514,False,Базы данных
+u_regular_061,2026-10-16,08:46,/stats,view_transcript,274,True,Веб-разработка
+u_regular_062,2026-10-16,09:25,/search,view_home,17,False,Операционные системы
+u_regular_066,2026-10-16,15:24,/lecture/5,view_transcript,528,False,Алгоритмы
+u_onetime_111,2026-10-16,17:17,/upload,view_lecture,536,True,Машинное обучение
+u_power_023,2026-10-16,18:31,/upload,view_summary,479,False,Базы данных
+u_power_023,2026-10-17,07:46,/search,view_lecture,791,False,Линейная алгебра
+u_power_006,2026-10-17,11:09,/stats,upload_lecture,12,False,Машинное обучение
+u_regular_010,2026-10-17,14:06,/,view_transcript,293,True,Машинное обучение
+u_regular_033,2026-10-17,15:23,/lecture/1,view_transcript,462,False,Операционные системы
+u_power_016,2026-10-17,17:50,/lecture/3,view_home,25,True,Компьютерные сети
+u_power_017,2026-10-17,19:20,/upload,view_transcript,239,False,Python
+u_power_005,2026-10-17,21:08,/lecture/5,view_lecture,882,False,Дискретная математика
+u_power_013,2026-10-18,02:52,/lecture/3,view_summary,618,False,Линейная алгебра
+u_regular_062,2026-10-18,06:40,/search,view_summary,931,True,Веб-разработка
+u_regular_029,2026-10-18,09:01,/lecture/4,view_lecture,369,True,Физика
+u_power_015,2026-10-18,09:18,/search,view_transcript,240,False,Python
+u_onetime_048,2026-10-18,10:28,/lecture/3,search,55,True,Операционные системы
+u_power_014,2026-10-18,15:38,/upload,view_summary,605,False,Линейная алгебра
+u_power_008,2026-10-18,17:41,/lecture/3,view_home,23,False,Алгоритмы
+u_power_020,2026-10-19,05:17,/lecture/1,view_summary,433,True,Операционные системы
+u_regular_070,2026-10-19,10:50,/lecture/2,view_lecture,416,False,Операционные системы
+u_power_011,2026-10-19,11:24,/lecture/2,view_home,20,False,Матанализ
+u_regular_014,2026-10-19,12:21,/lecture/4,upload_lecture,29,False,Операционные системы
+u_onetime_121,2026-10-19,13:28,/lecture/3,view_lecture,739,True,Операционные системы
+u_regular_053,2026-10-19,13:58,/upload,download,8,False,Веб-разработка
+u_onetime_086,2026-10-19,14:22,/lecture/5,view_lecture,699,True,Компьютерные сети
+u_onetime_018,2026-10-19,16:29,/,view_transcript,463,True,Веб-разработка
+u_regular_066,2026-10-19,17:40,/lecture/4,upload_lecture,34,False,Дискретная математика
+u_power_014,2026-10-19,19:29,/lecture/3,view_lecture,777,False,Веб-разработка
+u_power_021,2026-10-19,20:07,/lecture/3,view_lecture,853,True,Python
+u_power_023,2026-10-19,22:14,/lecture/4,view_transcript,360,False,Линейная алгебра
+u_power_015,2026-10-20,00:34,/,upload_lecture,33,False,Дискретная математика
+u_power_005,2026-10-20,07:31,/stats,view_summary,372,False,Python
+u_power_008,2026-10-20,08:12,/stats,view_summary,1116,False,Физика
+u_power_001,2026-10-20,12:08,/lecture/1,view_summary,733,False,Линейная алгебра
+u_regular_021,2026-10-20,12:21,/lecture/4,view_summary,353,True,Алгоритмы
+u_regular_041,2026-10-20,14:48,/upload,view_transcript,499,True,Матанализ
+u_power_000,2026-10-20,16:37,/search,view_home,16,False,Операционные системы
+u_onetime_066,2026-10-20,20:12,/,view_lecture,746,True,Компьютерные сети
+u_power_023,2026-10-21,09:49,/lecture/3,view_summary,1177,False,Матанализ
+u_power_008,2026-10-21,14:24,/lecture/4,view_summary,476,False,Физика
+u_power_014,2026-10-21,16:07,/lecture/4,view_summary,547,False,Линейная алгебра
+u_onetime_090,2026-10-21,16:42,/lecture/5,view_home,25,True,Матанализ
+u_power_004,2026-10-21,16:46,/lecture/5,view_summary,539,False,Веб-разработка
+u_regular_046,2026-10-21,19:49,/,search,28,True,Базы данных
+u_power_013,2026-10-21,20:21,/search,view_summary,350,False,Базы данных
+u_regular_059,2026-10-21,20:35,/lecture/5,view_lecture,589,True,Линейная алгебра
+u_onetime_016,2026-10-22,11:08,/,view_transcript,226,True,Алгоритмы
+u_regular_063,2026-10-22,11:35,/,view_transcript,506,False,Машинное обучение
+u_regular_010,2026-10-22,12:06,/upload,view_transcript,407,False,Алгоритмы
+u_power_017,2026-10-22,12:29,/search,view_lecture,694,False,Теория вероятностей
+u_onetime_034,2026-10-22,18:51,/lecture/2,search,25,True,Физика
+u_power_024,2026-10-23,02:02,/lecture/1,view_home,23,False,Матанализ
+u_regular_060,2026-10-23,05:55,/,view_lecture,449,True,Базы данных
+u_onetime_032,2026-10-23,08:06,/lecture/5,view_summary,662,True,Теория вероятностей
+u_regular_061,2026-10-23,08:40,/,view_lecture,454,False,Физика
+u_power_016,2026-10-23,10:02,/search,view_transcript,286,False,Дискретная математика
+u_power_021,2026-10-23,11:40,/,view_transcript,341,False,Теория вероятностей
+u_regular_024,2026-10-23,11:46,/lecture/3,view_lecture,754,False,Машинное обучение
+u_onetime_135,2026-10-23,17:18,/stats,view_summary,710,True,Python
+u_power_012,2026-10-23,17:46,/lecture/3,download,10,False,Веб-разработка
+u_power_013,2026-10-23,18:48,/,view_transcript,371,False,Компьютерные сети
+u_regular_057,2026-10-23,22:35,/lecture/2,view_transcript,378,False,Базы данных
+u_power_012,2026-10-23,22:37,/lecture/5,view_lecture,362,False,Компьютерные сети
+u_onetime_085,2026-10-24,06:53,/,view_transcript,574,True,Операционные системы
+u_regular_044,2026-10-24,08:44,/search,view_lecture,813,False,Машинное обучение
+u_regular_038,2026-10-24,09:55,/lecture/4,download,7,False,Физика
+u_power_014,2026-10-24,12:47,/lecture/2,view_home,27,False,Дискретная математика
+u_regular_036,2026-10-24,16:01,/stats,view_transcript,501,False,Базы данных
+u_regular_055,2026-10-24,16:59,/lecture/2,search,11,False,Физика
+u_regular_011,2026-10-24,18:20,/lecture/3,view_transcript,520,False,Дискретная математика
+u_onetime_101,2026-10-24,19:06,/search,view_transcript,365,True,Машинное обучение
+u_regular_030,2026-10-25,06:38,/stats,download,4,False,Базы данных
+u_regular_053,2026-10-25,11:04,/upload,view_transcript,210,False,Линейная алгебра
+u_power_004,2026-10-25,17:30,/upload,view_home,17,False,Машинное обучение
+u_power_004,2026-10-25,19:31,/lecture/4,view_lecture,590,True,Компьютерные сети
+u_regular_002,2026-10-26,08:33,/lecture/1,view_transcript,529,True,Матанализ
+u_regular_035,2026-10-26,14:55,/stats,view_home,8,False,Матанализ
+u_regular_016,2026-10-26,16:33,/lecture/4,view_home,14,False,Физика
+u_power_006,2026-10-26,18:54,/upload,view_lecture,550,False,Теория вероятностей
+u_regular_000,2026-10-27,07:58,/lecture/1,view_transcript,549,False,Теория вероятностей
+u_power_005,2026-10-27,11:13,/lecture/5,view_summary,455,True,Операционные системы
+u_onetime_072,2026-10-27,13:13,/lecture/1,view_transcript,586,True,Веб-разработка
+u_onetime_054,2026-10-27,15:27,/upload,view_summary,414,True,Машинное обучение
+u_power_002,2026-10-27,15:27,/lecture/2,view_home,25,True,Базы данных
+u_regular_071,2026-10-27,19:53,/lecture/5,view_summary,1138,True,Веб-разработка
+u_onetime_036,2026-10-27,19:54,/stats,view_summary,351,True,Python
+u_regular_030,2026-10-27,20:24,/search,view_lecture,491,False,Машинное обучение
+u_regular_007,2026-10-27,21:54,/stats,view_lecture,676,False,Веб-разработка
+u_regular_020,2026-10-27,23:33,/lecture/4,view_transcript,261,False,Дискретная математика
+u_power_012,2026-10-28,05:28,/lecture/3,view_transcript,295,False,Операционные системы
+u_power_011,2026-10-28,06:54,/lecture/4,view_home,5,False,Базы данных
+u_power_018,2026-10-28,07:48,/lecture/4,view_summary,302,False,Дискретная математика
+u_power_023,2026-10-28,08:36,/search,download,4,False,Дискретная математика
+u_regular_024,2026-10-28,09:15,/lecture/2,view_lecture,780,False,Дискретная математика
+u_power_007,2026-10-28,10:04,/upload,download,4,False,Матанализ
+u_onetime_147,2026-10-28,15:22,/lecture/5,view_lecture,856,True,Линейная алгебра
+u_regular_025,2026-10-28,20:59,/lecture/5,view_home,6,False,Компьютерные сети
+u_power_004,2026-10-29,00:27,/lecture/3,view_lecture,435,False,Матанализ
+u_onetime_136,2026-10-29,07:16,/stats,view_lecture,713,True,Python
+u_regular_052,2026-10-29,07:26,/stats,view_transcript,209,False,Линейная алгебра
+u_power_006,2026-10-29,14:03,/lecture/1,view_transcript,470,False,Дискретная математика
+u_onetime_006,2026-10-29,15:59,/lecture/3,view_lecture,865,True,Веб-разработка
+u_power_003,2026-10-29,16:44,/stats,view_lecture,364,False,Теория вероятностей
+u_regular_016,2026-10-29,19:58,/upload,view_lecture,747,False,Физика
+u_power_013,2026-10-29,20:00,/stats,view_summary,938,False,Теория вероятностей
+u_power_023,2026-10-29,20:02,/upload,download,7,False,Машинное обучение
+u_onetime_091,2026-10-30,08:16,/search,view_lecture,516,True,Дискретная математика
+u_power_023,2026-10-30,14:05,/,view_lecture,814,False,Веб-разработка
+u_regular_019,2026-10-30,16:50,/search,view_summary,342,False,Операционные системы
+u_regular_054,2026-10-30,17:34,/lecture/2,view_transcript,374,False,Физика
+u_regular_025,2026-10-30,18:49,/lecture/5,view_lecture,840,True,Матанализ
+u_onetime_033,2026-10-30,19:03,/upload,view_summary,961,True,Python
+u_onetime_093,2026-10-31,02:34,/lecture/2,view_home,16,True,Веб-разработка
+u_regular_018,2026-10-31,13:19,/,view_summary,905,True,Дискретная математика
+u_power_008,2026-10-31,15:49,/lecture/1,view_summary,538,False,Алгоритмы
+u_onetime_075,2026-10-31,16:49,/lecture/2,view_home,18,True,Машинное обучение
+u_regular_045,2026-11-01,08:15,/lecture/2,view_lecture,605,False,Базы данных
+u_regular_037,2026-11-01,09:51,/search,view_summary,604,True,Алгоритмы
+u_regular_029,2026-11-01,16:51,/search,view_home,27,False,Python
+u_power_023,2026-11-01,20:00,/search,view_transcript,251,False,Матанализ
+u_regular_005,2026-11-01,22:18,/upload,view_summary,646,False,Линейная алгебра
+u_regular_062,2026-11-02,01:34,/,view_summary,312,False,Компьютерные сети
+u_onetime_088,2026-11-02,03:21,/lecture/5,view_summary,1117,True,Машинное обучение
+u_power_017,2026-11-02,07:26,/lecture/3,view_transcript,212,False,Веб-разработка
+u_onetime_040,2026-11-02,08:18,/stats,view_lecture,359,True,Python
+u_onetime_106,2026-11-02,09:51,/lecture/3,view_lecture,586,True,Компьютерные сети
+u_power_001,2026-11-02,10:11,/,view_lecture,761,False,Дискретная математика
+u_power_018,2026-11-02,10:21,/stats,download,2,False,Физика
+u_power_015,2026-11-02,11:12,/,upload_lecture,35,False,Физика
+u_regular_056,2026-11-03,05:22,/stats,download,8,False,Дискретная математика
+u_regular_071,2026-11-03,08:19,/lecture/5,view_lecture,457,False,Теория вероятностей
+u_regular_030,2026-11-03,11:51,/upload,view_transcript,590,False,Машинное обучение
+u_power_001,2026-11-03,12:31,/search,view_transcript,407,False,Матанализ
+u_onetime_014,2026-11-03,12:58,/lecture/3,view_summary,446,True,Матанализ
+u_onetime_130,2026-11-03,13:38,/lecture/4,view_home,18,True,Операционные системы
+u_regular_003,2026-11-03,19:57,/lecture/4,view_lecture,535,False,Физика
+u_regular_000,2026-11-03,22:08,/lecture/4,view_transcript,482,True,Алгоритмы
+u_regular_039,2026-11-03,23:29,/search,view_transcript,337,True,Python
+u_regular_018,2026-11-04,06:29,/lecture/4,view_transcript,209,False,Базы данных
+u_power_023,2026-11-04,16:52,/lecture/2,view_summary,714,False,Python
+u_regular_028,2026-11-04,18:32,/search,view_summary,699,False,Python
+u_regular_043,2026-11-04,19:34,/lecture/3,view_transcript,468,True,Линейная алгебра
+u_regular_055,2026-11-04,23:14,/lecture/4,search,56,False,Операционные системы
+u_power_006,2026-11-05,00:54,/,search,25,False,Линейная алгебра
+u_onetime_042,2026-11-05,06:11,/lecture/2,view_home,7,True,Теория вероятностей
+u_power_017,2026-11-05,06:46,/lecture/2,view_home,13,False,Линейная алгебра
+u_power_001,2026-11-05,07:07,/lecture/4,view_lecture,856,False,Компьютерные сети
+u_power_005,2026-11-05,08:25,/lecture/2,view_lecture,355,False,Линейная алгебра
+u_regular_033,2026-11-05,09:12,/search,view_summary,542,False,Python
+u_power_016,2026-11-05,18:07,/search,view_lecture,408,False,Физика
+u_regular_031,2026-11-05,19:43,/lecture/1,upload_lecture,11,False,Операционные системы
+u_power_006,2026-11-05,21:51,/lecture/5,upload_lecture,30,False,Операционные системы
+u_power_020,2026-11-06,06:32,/stats,upload_lecture,44,False,Теория вероятностей
+u_power_018,2026-11-06,14:44,/lecture/2,view_summary,743,True,Линейная алгебра
+u_power_023,2026-11-06,16:17,/stats,search,26,False,Операционные системы
+u_power_015,2026-11-06,16:21,/lecture/1,view_transcript,531,False,Дискретная математика
+u_power_006,2026-11-06,18:46,/lecture/1,view_lecture,680,False,Машинное обучение
+u_power_021,2026-11-06,19:23,/search,view_transcript,440,False,Линейная алгебра
+u_power_014,2026-11-06,19:25,/stats,view_summary,307,False,Веб-разработка
+u_power_024,2026-11-06,19:32,/lecture/1,view_summary,1146,False,Операционные системы
+u_power_007,2026-11-06,22:25,/lecture/3,view_home,19,False,Базы данных
+u_power_015,2026-11-07,08:43,/lecture/2,view_home,28,False,Физика
+u_regular_015,2026-11-07,17:02,/,view_lecture,356,True,Физика
+u_regular_064,2026-11-07,20:14,/search,view_lecture,880,True,Базы данных
+u_onetime_026,2026-11-07,20:27,/lecture/2,download,10,True,Машинное обучение
+u_onetime_047,2026-11-08,09:16,/upload,view_home,16,True,Физика
+u_power_019,2026-11-08,10:54,/stats,view_transcript,186,False,Алгоритмы
+u_onetime_100,2026-11-08,12:23,/lecture/4,view_home,25,True,Python
+u_onetime_035,2026-11-08,13:27,/lecture/2,upload_lecture,39,True,Алгоритмы
+u_regular_059,2026-11-08,17:19,/search,view_lecture,825,False,Линейная алгебра
+u_onetime_067,2026-11-08,17:47,/lecture/4,view_summary,501,True,Теория вероятностей
+u_power_013,2026-11-08,17:59,/search,view_transcript,300,True,Базы данных
+u_onetime_025,2026-11-08,18:08,/lecture/1,view_summary,862,True,Базы данных
+u_onetime_103,2026-11-08,18:29,/lecture/3,view_transcript,554,True,Дискретная математика
+u_power_021,2026-11-08,19:56,/upload,download,8,False,Машинное обучение
+u_regular_072,2026-11-09,04:23,/stats,view_summary,1131,True,Операционные системы
+u_power_019,2026-11-09,04:52,/stats,view_transcript,495,False,Физика
+u_regular_070,2026-11-09,08:49,/search,view_summary,1044,False,Машинное обучение
+u_regular_033,2026-11-09,10:19,/lecture/1,search,55,False,Дискретная математика
+u_power_009,2026-11-09,10:31,/lecture/2,view_home,6,False,Операционные системы
+u_regular_065,2026-11-09,10:48,/upload,view_summary,1109,False,Компьютерные сети
+u_power_007,2026-11-09,11:53,/lecture/4,view_summary,309,False,Python
+u_regular_030,2026-11-09,13:02,/lecture/3,view_summary,495,True,Дискретная математика
+u_power_005,2026-11-09,17:48,/upload,view_transcript,574,False,Python
+u_power_007,2026-11-09,18:15,/,upload_lecture,36,False,Физика
+u_power_008,2026-11-09,18:22,/lecture/4,download,10,False,Теория вероятностей
+u_onetime_087,2026-11-09,19:57,/lecture/3,view_lecture,524,True,Теория вероятностей
+u_regular_005,2026-11-09,20:23,/lecture/1,view_transcript,319,True,Базы данных
+u_onetime_141,2026-11-10,01:26,/search,view_home,8,True,Алгоритмы
+u_onetime_139,2026-11-10,07:18,/search,view_transcript,537,True,Алгоритмы
+u_power_008,2026-11-10,09:29,/lecture/1,view_home,30,False,Алгоритмы
+u_power_023,2026-11-10,09:57,/lecture/1,download,9,False,Дискретная математика
+u_power_020,2026-11-10,11:50,/lecture/2,view_summary,838,False,Матанализ
+u_onetime_080,2026-11-10,13:10,/search,view_summary,786,True,Базы данных
+u_power_018,2026-11-10,17:25,/search,search,15,False,Линейная алгебра
+u_onetime_071,2026-11-10,19:19,/lecture/4,view_lecture,740,True,Линейная алгебра
+u_regular_060,2026-11-10,21:37,/lecture/1,view_summary,602,False,Физика
+u_regular_025,2026-11-10,21:45,/lecture/3,search,17,False,Алгоритмы
+u_power_021,2026-11-11,08:02,/lecture/5,view_home,24,False,Компьютерные сети
+u_onetime_108,2026-11-11,18:44,/search,view_transcript,544,True,Линейная алгебра
+u_regular_045,2026-11-11,21:50,/upload,view_summary,594,False,Операционные системы
+u_regular_032,2026-11-12,04:09,/lecture/4,view_summary,679,False,Линейная алгебра
+u_power_007,2026-11-12,06:42,/lecture/3,download,5,False,Базы данных
+u_onetime_105,2026-11-12,16:24,/lecture/4,view_lecture,806,True,Матанализ
+u_regular_017,2026-11-12,17:39,/lecture/1,view_lecture,623,False,Линейная алгебра
+u_power_013,2026-11-12,18:50,/lecture/4,view_lecture,848,False,Теория вероятностей
+u_regular_034,2026-11-13,06:20,/search,view_summary,760,False,Веб-разработка
+u_power_004,2026-11-13,07:54,/,view_transcript,355,False,Python
+u_regular_047,2026-11-13,09:47,/lecture/1,view_summary,338,False,Теория вероятностей
+u_power_007,2026-11-13,11:32,/lecture/1,view_summary,353,False,Физика
+u_power_018,2026-11-13,13:54,/upload,view_transcript,341,False,Линейная алгебра
+u_regular_052,2026-11-13,15:10,/search,view_lecture,832,False,Алгоритмы
+u_power_003,2026-11-13,16:40,/upload,view_transcript,411,False,Веб-разработка
+u_power_009,2026-11-13,19:51,/lecture/1,view_lecture,477,False,Физика
+u_power_021,2026-11-14,05:54,/upload,view_home,21,False,Базы данных
+u_onetime_110,2026-11-14,11:35,/stats,view_transcript,397,True,Дискретная математика
+u_power_022,2026-11-14,14:21,/upload,view_lecture,540,False,Базы данных
+u_regular_050,2026-11-14,18:00,/lecture/2,view_lecture,668,False,Python
+u_power_005,2026-11-15,06:16,/lecture/5,view_lecture,361,False,Компьютерные сети
+u_power_024,2026-11-15,06:24,/,view_lecture,411,False,Физика
+u_regular_008,2026-11-15,09:55,/,view_lecture,451,False,Базы данных
+u_power_009,2026-11-15,10:47,/,view_summary,905,False,Машинное обучение
+u_regular_007,2026-11-15,18:09,/upload,search,51,False,Линейная алгебра
+u_power_005,2026-11-15,18:22,/lecture/1,download,7,False,Физика
+u_regular_058,2026-11-15,18:35,/lecture/4,view_lecture,513,False,Базы данных
+u_regular_014,2026-11-16,06:03,/,upload_lecture,58,False,Веб-разработка
+u_onetime_023,2026-11-16,10:01,/lecture/3,view_home,16,True,Физика
+u_onetime_065,2026-11-16,12:46,/stats,view_summary,746,True,Алгоритмы
+u_power_014,2026-11-16,13:55,/lecture/4,view_transcript,462,False,Дискретная математика
+u_power_019,2026-11-16,16:20,/lecture/5,view_transcript,376,False,Операционные системы
+u_regular_021,2026-11-16,17:05,/lecture/4,view_lecture,685,False,Матанализ
+u_regular_037,2026-11-17,08:55,/lecture/4,view_summary,1051,False,Теория вероятностей
+u_power_016,2026-11-17,09:16,/lecture/4,search,22,False,Машинное обучение
+u_onetime_051,2026-11-17,09:21,/stats,view_lecture,570,True,Линейная алгебра
+u_power_010,2026-11-17,10:51,/upload,download,5,False,Линейная алгебра
+u_regular_042,2026-11-17,14:32,/lecture/1,view_home,6,True,Машинное обучение
+u_power_024,2026-11-17,18:07,/lecture/4,view_summary,724,True,Машинное обучение
+u_power_012,2026-11-17,20:10,/lecture/2,view_home,15,True,Физика
+u_regular_070,2026-11-17,21:12,/lecture/5,view_transcript,270,True,Дискретная математика
+u_regular_013,2026-11-17,21:53,/lecture/1,view_summary,329,True,Базы данных
+u_power_002,2026-11-18,08:13,/lecture/4,search,13,False,Компьютерные сети
+u_power_017,2026-11-18,11:22,/lecture/1,view_summary,1183,False,Линейная алгебра
+u_regular_007,2026-11-18,12:17,/lecture/2,view_home,16,False,Линейная алгебра
+u_regular_036,2026-11-18,15:32,/lecture/1,view_summary,906,True,Матанализ
+u_regular_046,2026-11-18,18:15,/lecture/2,view_lecture,843,False,Веб-разработка
+u_regular_049,2026-11-18,19:57,/stats,view_transcript,398,False,Дискретная математика
+u_power_016,2026-11-19,05:03,/,view_summary,969,False,Python
+u_power_022,2026-11-19,06:12,/lecture/4,view_lecture,761,False,Операционные системы
+u_onetime_122,2026-11-19,06:47,/lecture/2,view_home,29,True,Веб-разработка
+u_power_017,2026-11-19,09:46,/lecture/1,view_home,15,False,Алгоритмы
+u_regular_066,2026-11-19,10:15,/lecture/3,view_summary,384,False,Матанализ
+u_onetime_138,2026-11-19,18:40,/lecture/2,view_transcript,206,True,Базы данных
+u_onetime_058,2026-11-19,18:59,/lecture/1,download,4,True,Теория вероятностей
+u_onetime_007,2026-11-19,20:23,/upload,view_summary,1021,True,Python
+u_regular_017,2026-11-20,14:48,/search,view_summary,893,False,Веб-разработка
+u_power_024,2026-11-20,14:57,/lecture/1,view_summary,357,False,Базы данных
+u_regular_004,2026-11-20,17:19,/lecture/4,view_summary,334,True,Машинное обучение
+u_power_006,2026-11-20,17:49,/lecture/5,view_transcript,539,True,Алгоритмы
+u_regular_001,2026-11-20,18:48,/,view_transcript,457,False,Операционные системы
+u_power_008,2026-11-20,23:34,/lecture/4,view_summary,691,False,Линейная алгебра
+u_onetime_000,2026-11-21,07:47,/lecture/1,view_lecture,528,True,Машинное обучение
+u_regular_003,2026-11-21,08:16,/lecture/1,view_summary,1038,False,Веб-разработка
+u_regular_016,2026-11-21,12:07,/lecture/1,view_transcript,346,True,Операционные системы
+u_power_006,2026-11-21,15:39,/lecture/3,upload_lecture,15,False,Алгоритмы
+u_power_001,2026-11-21,15:58,/stats,view_summary,477,False,Матанализ
+u_power_015,2026-11-21,16:39,/stats,view_home,11,False,Алгоритмы
+u_power_019,2026-11-21,17:41,/lecture/2,view_lecture,859,False,Машинное обучение
+u_power_006,2026-11-21,18:41,/lecture/3,view_summary,367,False,Машинное обучение
+u_regular_072,2026-11-21,20:06,/lecture/4,view_summary,973,False,Матанализ
+u_regular_031,2026-11-21,22:03,/lecture/5,view_home,25,False,Дискретная математика
+u_power_018,2026-11-21,22:18,/upload,view_transcript,371,False,Python
+u_power_014,2026-11-22,09:13,/stats,view_lecture,719,False,Python
+u_onetime_063,2026-11-22,14:43,/lecture/4,download,10,True,Python
+u_power_012,2026-11-22,15:11,/lecture/4,view_lecture,690,False,Матанализ
+u_power_019,2026-11-22,15:15,/lecture/3,view_transcript,587,False,Машинное обучение
+u_power_022,2026-11-22,15:18,/upload,view_summary,556,False,Физика
+u_regular_048,2026-11-22,15:31,/stats,search,18,False,Линейная алгебра
+u_regular_072,2026-11-22,16:36,/lecture/4,download,8,False,Теория вероятностей
+u_regular_022,2026-11-22,17:32,/lecture/3,view_lecture,671,True,Матанализ
+u_power_022,2026-11-22,19:09,/lecture/3,upload_lecture,24,False,Физика
+u_onetime_142,2026-11-22,19:31,/stats,download,6,True,Машинное обучение
+u_regular_019,2026-11-22,19:54,/stats,view_home,24,True,Теория вероятностей
+u_power_018,2026-11-22,21:32,/lecture/1,search,41,False,Алгоритмы
+u_power_004,2026-11-22,23:09,/,view_home,23,False,Операционные системы
+u_power_018,2026-11-23,02:25,/stats,view_transcript,465,False,Python
+u_regular_001,2026-11-23,06:21,/lecture/5,search,44,True,Дискретная математика
+u_power_015,2026-11-23,07:22,/lecture/5,view_lecture,614,True,Дискретная математика
+u_regular_047,2026-11-23,09:18,/upload,view_lecture,360,False,Веб-разработка
+u_regular_026,2026-11-23,11:09,/search,view_home,14,False,Машинное обучение
+u_onetime_049,2026-11-23,15:42,/upload,search,29,True,Матанализ
+u_power_018,2026-11-23,17:21,/lecture/2,view_lecture,355,False,Линейная алгебра
+u_onetime_003,2026-11-23,17:26,/,view_lecture,584,True,Матанализ
+u_power_014,2026-11-23,17:57,/lecture/1,view_summary,492,False,Компьютерные сети
+u_regular_054,2026-11-23,19:07,/lecture/5,upload_lecture,44,True,Компьютерные сети
+u_power_017,2026-11-23,20:10,/,view_home,27,False,Матанализ
+u_regular_000,2026-11-23,22:04,/lecture/4,view_transcript,315,False,Операционные системы
+u_power_019,2026-11-23,22:11,/lecture/4,view_transcript,535,False,Машинное обучение
+u_power_021,2026-11-24,03:10,/lecture/5,view_transcript,249,False,Компьютерные сети
+u_power_016,2026-11-24,07:33,/lecture/5,view_lecture,440,False,Алгоритмы
+u_onetime_062,2026-11-24,08:21,/lecture/3,view_lecture,371,True,Дискретная математика
+u_onetime_008,2026-11-24,09:18,/upload,download,5,True,Теория вероятностей
+u_power_009,2026-11-24,09:34,/,search,57,True,Физика
+u_power_022,2026-11-24,10:37,/lecture/4,upload_lecture,46,False,Дискретная математика
+u_power_007,2026-11-24,11:47,/lecture/2,view_summary,406,False,Компьютерные сети
+u_regular_023,2026-11-24,11:49,/lecture/5,view_summary,911,False,Матанализ
+u_regular_003,2026-11-24,12:00,/,view_summary,1002,False,Операционные системы
+u_power_024,2026-11-24,14:10,/search,view_summary,650,False,Операционные системы
+u_regular_010,2026-11-24,14:29,/,view_summary,331,False,Линейная алгебра
+u_power_019,2026-11-24,16:32,/,view_home,20,True,Компьютерные сети
+u_onetime_044,2026-11-24,16:33,/lecture/2,view_lecture,567,True,Веб-разработка
+u_regular_029,2026-11-24,16:49,/lecture/4,view_summary,1074,False,Матанализ
+u_regular_036,2026-11-24,16:57,/,view_summary,1162,False,Python
+u_power_024,2026-11-24,19:05,/search,view_lecture,782,False,Матанализ
+u_onetime_137,2026-11-24,20:29,/stats,view_transcript,276,True,Дискретная математика
+u_power_019,2026-11-25,05:24,/stats,view_lecture,620,False,Python
+u_regular_050,2026-11-25,07:19,/stats,upload_lecture,53,False,Машинное обучение
+u_regular_012,2026-11-25,07:22,/lecture/5,search,58,True,Машинное обучение
+u_onetime_010,2026-11-25,09:59,/lecture/1,view_summary,373,True,Компьютерные сети
+u_power_009,2026-11-25,16:11,/lecture/1,view_lecture,601,False,Матанализ
+u_power_021,2026-11-25,16:13,/upload,search,37,False,Физика
+u_regular_028,2026-11-25,17:33,/stats,download,3,False,Компьютерные сети
+u_power_021,2026-11-26,07:00,/upload,view_summary,933,False,Машинное обучение
+u_regular_006,2026-11-26,09:01,/lecture/4,view_summary,874,False,Операционные системы
+u_onetime_074,2026-11-26,10:51,/,upload_lecture,11,True,Физика
+u_power_024,2026-11-26,17:33,/stats,view_transcript,202,False,Теория вероятностей
+u_regular_006,2026-11-26,18:16,/lecture/4,view_summary,1142,False,Алгоритмы
+u_regular_045,2026-11-26,18:46,/lecture/3,view_summary,1122,False,Операционные системы
+u_power_013,2026-11-26,22:09,/search,view_home,29,False,Матанализ
+u_power_014,2026-11-27,01:58,/,view_home,10,False,Физика
+u_power_021,2026-11-27,08:29,/upload,view_summary,338,False,Алгоритмы
+u_regular_052,2026-11-27,09:37,/search,view_transcript,441,False,Python
+u_power_021,2026-11-27,10:05,/lecture/5,view_lecture,748,False,Теория вероятностей
+u_power_007,2026-11-27,10:45,/lecture/2,view_summary,341,False,Дискретная математика
+u_regular_068,2026-11-27,11:08,/search,view_lecture,574,True,Матанализ
+u_power_015,2026-11-27,11:19,/lecture/1,view_transcript,257,False,Физика
+u_regular_060,2026-11-27,11:48,/search,search,56,False,Линейная алгебра
+u_power_013,2026-11-27,12:52,/lecture/3,view_summary,1154,False,Дискретная математика
+u_power_005,2026-11-27,13:13,/lecture/1,view_home,8,False,Алгоритмы
+u_regular_051,2026-11-27,18:55,/search,view_summary,838,False,Компьютерные сети
+u_regular_033,2026-11-27,22:20,/upload,view_summary,1026,False,Компьютерные сети
+u_regular_037,2026-11-28,06:28,/lecture/2,view_transcript,417,False,Дискретная математика
+u_power_016,2026-11-28,07:28,/lecture/3,view_lecture,860,False,Линейная алгебра
+u_regular_051,2026-11-28,07:58,/lecture/2,download,7,True,Физика
+u_regular_003,2026-11-28,09:54,/search,view_lecture,693,True,Алгоритмы
+u_regular_031,2026-11-28,13:28,/lecture/5,view_home,16,False,Базы данных
+u_regular_072,2026-11-28,15:28,/stats,view_lecture,774,False,Матанализ
+u_power_019,2026-11-28,15:46,/lecture/5,search,16,False,Веб-разработка
+u_regular_043,2026-11-28,16:38,/lecture/2,view_transcript,515,False,Машинное обучение
+u_power_019,2026-11-28,18:17,/lecture/3,view_lecture,651,False,Линейная алгебра
+u_power_015,2026-11-28,20:19,/stats,view_home,17,False,Операционные системы
+u_power_016,2026-11-29,08:44,/lecture/3,view_summary,309,False,Теория вероятностей
+u_regular_063,2026-11-29,09:43,/,search,15,True,Алгоритмы
+u_onetime_076,2026-11-29,11:25,/upload,view_lecture,305,True,Теория вероятностей
+u_power_009,2026-11-29,11:36,/lecture/2,view_summary,876,False,Линейная алгебра
+u_regular_056,2026-11-29,12:09,/stats,view_lecture,488,False,Линейная алгебра
+u_onetime_004,2026-11-29,12:17,/lecture/4,upload_lecture,58,True,Алгоритмы
+u_power_019,2026-11-29,15:20,/lecture/2,view_summary,866,False,Физика
+u_power_024,2026-11-29,15:27,/lecture/2,view_home,20,False,Алгоритмы
+u_regular_051,2026-11-29,15:30,/lecture/2,view_summary,1121,False,Физика
+u_power_013,2026-11-29,17:55,/search,view_lecture,607,False,Дискретная математика
+u_regular_013,2026-11-29,18:58,/lecture/1,view_lecture,306,False,Матанализ
+u_power_010,2026-11-29,21:25,/,search,59,True,Матанализ
